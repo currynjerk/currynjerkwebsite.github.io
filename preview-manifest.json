@@ -1,0 +1,13 @@
+{
+  "source_site_version": 35,
+  "source_commit": "1eb32bcc4156b8f4061ed3859768ffa78847322e",
+  "purpose": "Temporary stakeholder review",
+  "preview_url": "https://currynjerk.github.io/currynjerkwebsite.github.io/",
+  "publishing_source": {
+    "branch": "main",
+    "path": "/docs"
+  },
+  "content_routes": 23,
+  "html_files": 31,
+  "files": 254
+}
