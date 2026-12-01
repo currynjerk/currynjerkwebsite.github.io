@@ -1,6 +1,6 @@
 {
-  "source_site_version": 35,
-  "source_commit": "1eb32bcc4156b8f4061ed3859768ffa78847322e",
+  "source_site_version": 36,
+  "source_commit": "fdac93fa423ed5b2ec7ddf3bb64f7a59203c743a",
   "purpose": "Temporary stakeholder review",
   "preview_url": "https://currynjerk.github.io/currynjerkwebsite.github.io/",
   "publishing_source": {
@@ -9,5 +9,7 @@
   },
   "content_routes": 23,
   "html_files": 31,
-  "files": 254
+  "files": 254,
+  "pricing_verified_date": "2026-12-01",
+  "verified_price_updates": 24
 }
