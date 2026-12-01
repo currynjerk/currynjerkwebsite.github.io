@@ -1,11 +1,11 @@
 # Curry N Jerk: GitHub Pages stakeholder preview
 
-This guide describes the planned publication of a temporary website preview outside ChatGPT. It does not confirm that deployment has finished. The publisher will confirm the working link after the checks below pass.
+Use this guide to publish and update the temporary website preview outside ChatGPT. Repository setup was completed on December 1, 2026 with GitHub Pages serving main → /docs. The Actions tab records the status of each deployment.
 
 ## Preview details
 
 - **Repository:** [currynjerk/currynjerkwebsite.github.io](https://github.com/currynjerk/currynjerkwebsite.github.io)
-- **Expected preview address:** [https://currynjerk.github.io/currynjerkwebsite.github.io/](https://currynjerk.github.io/currynjerkwebsite.github.io/)
+- **Preview address:** [https://currynjerk.github.io/currynjerkwebsite.github.io/](https://currynjerk.github.io/currynjerkwebsite.github.io/)
 - **Publishing branch:** `main`
 - **Publishing folder:** `/docs`
 - **Purpose:** temporary stakeholder review while the restaurant website is being finished.
